@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bio-Data</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="assets/img/profile.png" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script defer src="assets/js/main.js"></script>
+</head>
+<body class="light">
+  <header class="site-header">
+    <div class="logo">My Portfolio</div>
+    <nav class="main-nav" aria-label="Primary">
+      <button id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="navMenu">☰</button>
+      <ul id="navMenu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="biodata.html" class="active">Bio-Data</a></li>
+        <li><button id="themeToggle" type="button" class="theme-btn" aria-pressed="false">Dark Mode</button></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h1>Bio-Data</h1>
+    <section class="bio-grid" aria-labelledby="personal-info-title">
+      <h2 id="personal-info-title">Personal Information</h2>
+      <table class="data-table" aria-describedby="personal-info-title">
+        <tbody>
+          <tr><th scope="row">Full Name</th><td>Modh Arman</td></tr>
+          <tr><th scope="row">Date of Birth</th><td>05/10/2005</td></tr>
+          <tr><th scope="row">Gender</th><td>Male</td></tr>
+          <tr><th scope="row">Nationality</th><td>India</td></tr>
+          <tr><th scope="row">Address</th><td>Kundapura, Karnataka, India</td></tr>
+          <tr><th scope="row">Email</th><td><a href="mailto:arman@example.com">arman@gmail.com</a></td></tr>
+          <tr><th scope="row">Phone</th><td>8073629762</td></tr>
+          <tr><th scope="row">Languages</th><td>English, Kannada , Hindi</td></tr>
+          <tr><th scope="row">LinkedIn</th><td><a href="#" target="_blank" rel="noopener">Profile</a></td></tr>
+        </tbody>
+      </table>
+    </section>
+    <section class="bio-section" aria-labelledby="family-title">
+      <h2 id="family-title">Family Details</h2>
+      <ul>
+        <li>Father: GM Mustafa, business</li>
+        <li>Mother: Zubeda, House Wife</li>
+        <li>Siblings: 1</li>
+      </ul>
+    </section>
+    <section class="bio-section" aria-labelledby="hobbies-title">
+      <h2 id="hobbies-title">Hobbies & Interests</h2>
+      <ul class="pill-list">
+        <li>Coding</li><li>Reading</li><li>Photography</li><li>Travel</li><li>Music</li>
+      </ul>
+    </section>
+    <section class="bio-section" aria-labelledby="strengths-title">
+      <h2 id="strengths-title">Strengths</h2>
+      <ul>
+        <li>Problem Solving</li>
+        <li>Adaptability</li>
+        <li>Collaboration</li>
+        <li>Attention to Detail</li>
+      </ul>
+    </section>
+    <section class="bio-section" aria-labelledby="declaration-title">
+      <h2 id="declaration-title">Declaration</h2>
+      <p>I hereby declare that the above information is true and correct to the best of my knowledge and belief.</p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> My Portfolio. All rights reserved.</p>
+  </footer>
+</body>
+</html>

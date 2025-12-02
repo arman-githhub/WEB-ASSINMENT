@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Resume</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="assets/img/profile.png" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script defer src="assets/js/main.js"></script>
+</head>
+<body class="light">
+  <header class="site-header">
+    <div class="logo">My Portfolio</div>
+    <nav class="main-nav" aria-label="Primary">
+      <button id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="navMenu">☰</button>
+      <ul id="navMenu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resume.html" class="active">Resume</a></li>
+        <li><a href="biodata.html">Bio-Data</a></li>
+        <li><button id="themeToggle" type="button" class="theme-btn" aria-pressed="false">Dark Mode</button></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h1>Resume</h1>
+    <section class="resume-header" aria-label="Profile">
+      <div class="profile-wrap" style="display:flex;align-items:center;gap:1rem;flex-wrap:wrap;margin:1rem 0 2rem;">
+        <img src="Sample.jpg" alt="Profile photo" width="120" height="120" style="border-radius:50%; border:1px solid #d9e0e7; box-shadow: 0 2px 6px rgba(0,0,0,.12); background:#fff; object-fit:cover;" />
+        <div>
+          <h2 style="margin:0">Modh Arman</h2>
+          <p class="muted" style="margin:.25rem 0 0">Front-End Developer • Kundapura, India</p>
+          <p style="margin:.25rem 0 0"><a href="mailto:arman@gmail.com">arman@gmail.com</a> · +91-8073629762</p>
+        </div>
+      </div>
+    </section>
+    <section class="resume-section" aria-labelledby="summary-title">
+      <h2 id="summary-title">Professional Summary</h2>
+      <p>Detail-oriented and passionate web developer with a focus on creating accessible, performant, and user-centered interfaces. Adept at translating business requirements into technical solutions.</p>
+    </section>
+    <section class="resume-section" aria-labelledby="skills-title">
+      <h2 id="skills-title">Core Skills</h2>
+      <ul class="pill-list">
+        <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>jQuery</li><li>Accessibility (a11y)</li><li>Responsive Design</li><li>Git</li><li>Performance Optimization</li>
+      </ul>
+    </section>
+    <section class="resume-section" aria-labelledby="experience-title">
+      <h2 id="experience-title">Experience</h2>
+      <div class="timeline">
+        <article class="timeline-item" aria-labelledby="exp-role-1">
+          <h3 id="exp-role-1">Front-End Developer <span class="org">ABC Tech</span></h3>
+          <p class="period">2023 - Present</p>
+          <ul>
+            <li>Developed reusable UI components improving development speed by 25%.</li>
+            <li>Optimized critical rendering path reducing initial load time by ~40%.</li>
+            <li>Collaborated with designers to enhance accessibility compliance (WCAG 2.1 AA).</li>
+          </ul>
+        </article>
+        <article class="timeline-item" aria-labelledby="exp-role-2">
+          <h3 id="exp-role-2">Web Developer Intern <span class="org">XYZ Solutions</span></h3>
+          <p class="period">2022 - 2023</p>
+          <ul>
+            <li>Implemented responsive layouts and cross-browser fixes.</li>
+            <li>Integrated REST APIs and handled error states gracefully.</li>
+            <li>Participated in code reviews and documentation improvements.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+    <section class="resume-section" aria-labelledby="education-title">
+      <h2 id="education-title">Education</h2>
+      <ul>
+        <li><strong>Bachelor of Technology in Computer Science</strong> – University Name (2020 - 2024)</li>
+      </ul>
+    </section>
+    <section class="resume-section" aria-labelledby="projects-title">
+      <h2 id="projects-title">Selected Projects</h2>
+      <article class="project" aria-labelledby="proj-1">
+        <h3 id="proj-1">Portfolio Generator</h3>
+        <p>CLI tool that converts structured YAML into a static portfolio site, focusing on accessibility and performance.</p>
+        <ul class="tags"><li>Node.js</li><li>Static Site</li><li>Accessibility</li></ul>
+      </article>
+      <article class="project" aria-labelledby="proj-2">
+        <h3 id="proj-2">Responsive UI Component Library</h3>
+        <p>Lightweight CSS + JS component set emphasizing semantics, progressive enhancement, and theming.</p>
+        <ul class="tags"><li>CSS</li><li>Design System</li><li>Performance</li></ul>
+      </article>
+    </section>
+    <section class="resume-section" aria-labelledby="achievements-title">
+      <h2 id="achievements-title">Achievements</h2>
+      <ul>
+        <li>Improved Lighthouse performance score to 95+ across critical pages.</li>
+        <li>Presented internal workshop on Web Accessibility best practices.</li>
+      </ul>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> My Portfolio. All rights reserved.</p>
+  </footer>
+</body>
+</html>

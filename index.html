@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio - Home</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="assets/img/profile.png" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script defer src="assets/js/main.js"></script>
+</head>
+<body class="light">
+  <header class="site-header">
+    <div class="logo">My Portfolio</div>
+    <nav class="main-nav" aria-label="Primary">
+      <button id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="navMenu">☰</button>
+      <ul id="navMenu">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="biodata.html">Bio-Data</a></li>
+        <li><button id="themeToggle" type="button" class="theme-btn" aria-pressed="false">Dark Mode</button></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-content">
+        <h1>Welcome!</h1>
+        <p>This site showcases my professional resume and personal bio-data. Explore the sections to learn more about my background, skills, and interests.</p>
+        <a href="resume.html" class="btn primary">View Resume</a>
+        <a href="biodata.html" class="btn secondary">View Bio-Data</a>
+      </div>
+    </section>
+    <section class="highlights" aria-labelledby="hl-title">
+      <h2 id="hl-title">Highlights</h2>
+      <div class="cards">
+        <article class="card" tabindex="0">
+          <h3>Experience</h3>
+          <p>Several years of hands-on work with web technologies, building responsive and accessible interfaces.</p>
+        </article>
+        <article class="card" tabindex="0">
+          <h3>Skills</h3>
+          <p>HTML5, CSS3, JavaScript, jQuery, Responsive Design, Accessibility, Performance Optimization.</p>
+        </article>
+        <article class="card" tabindex="0">
+          <h3>Projects</h3>
+          <p>A portfolio of academic, freelance, and professional projects demonstrating problem solving.</p>
+        </article>
+      </div>
+    </section>
+    <section class="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Quick Contact</h2>
+      <form id="contactForm" novalidate>
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required />
+        </div>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required />
+        </div>
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+        </div>
+        <button type="submit" class="btn primary">Send</button>
+        <p id="formStatus" class="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> My Portfolio. All rights reserved.</p>
+  </footer>
+</body>
+</html>
